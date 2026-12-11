@@ -1,5 +1,5 @@
 ### Добро пожаловать и привет! 👋
-Меня зовут Елизавета. Я — QA Engineer с опытом тестирования банковских и финтех-систем.</br>
+Меня зовут Елизавета. Я — Главный специалист отдела тестирования бэк-офисных систем с опытом работы в банковской сфере.</br>
 <!--
 **serovaliz/serovaliz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
